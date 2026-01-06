@@ -1,0 +1,887 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\area3\\PROYECTOPRESENTACION\\projectBack\\BACKEND-CLEAN\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{8D6B33C5-CEE1-20B5-A207-99CBB61F699C}|WebAPI\\WebAPI.csproj|c:\\area3\\proyectopresentacion\\projectback\\backend-clean\\webapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8D6B33C5-CEE1-20B5-A207-99CBB61F699C}|WebAPI\\WebAPI.csproj|solutionrelative:webapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8D6B33C5-CEE1-20B5-A207-99CBB61F699C}|WebAPI\\WebAPI.csproj|c:\\area3\\proyectopresentacion\\projectback\\backend-clean\\webapi\\controllers\\artistcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8D6B33C5-CEE1-20B5-A207-99CBB61F699C}|WebAPI\\WebAPI.csproj|solutionrelative:webapi\\controllers\\artistcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E528BBC3-1C26-8C35-F682-23718816ADCD}|Domain\\Domain.csproj|c:\\area3\\proyectopresentacion\\projectback\\backend-clean\\domain\\interfaces\\icontractrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E528BBC3-1C26-8C35-F682-23718816ADCD}|Domain\\Domain.csproj|solutionrelative:domain\\interfaces\\icontractrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E528BBC3-1C26-8C35-F682-23718816ADCD}|Domain\\Domain.csproj|c:\\area3\\proyectopresentacion\\projectback\\backend-clean\\domain\\interfaces\\iartistrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E528BBC3-1C26-8C35-F682-23718816ADCD}|Domain\\Domain.csproj|solutionrelative:domain\\interfaces\\iartistrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9A7585DB-CC49-DBBC-4590-CF5DCE845996}|Aplication\\Aplication.csproj|c:\\area3\\proyectopresentacion\\projectback\\backend-clean\\aplication\\usecases\\artist\\getartistusecase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9A7585DB-CC49-DBBC-4590-CF5DCE845996}|Aplication\\Aplication.csproj|solutionrelative:aplication\\usecases\\artist\\getartistusecase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9A7585DB-CC49-DBBC-4590-CF5DCE845996}|Aplication\\Aplication.csproj|c:\\area3\\proyectopresentacion\\projectback\\backend-clean\\aplication\\usecases\\contracts\\getcontractusecase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9A7585DB-CC49-DBBC-4590-CF5DCE845996}|Aplication\\Aplication.csproj|solutionrelative:aplication\\usecases\\contracts\\getcontractusecase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9A7585DB-CC49-DBBC-4590-CF5DCE845996}|Aplication\\Aplication.csproj|c:\\area3\\proyectopresentacion\\projectback\\backend-clean\\aplication\\usecases\\user\\getuserusecase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9A7585DB-CC49-DBBC-4590-CF5DCE845996}|Aplication\\Aplication.csproj|solutionrelative:aplication\\usecases\\user\\getuserusecase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5872AEB3-BAA3-FE31-B0EB-0FB6DBEDCF83}|Infrastructure\\Infrastructure.csproj|c:\\area3\\proyectopresentacion\\projectback\\backend-clean\\infrastructure\\repository\\userrepositorio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5872AEB3-BAA3-FE31-B0EB-0FB6DBEDCF83}|Infrastructure\\Infrastructure.csproj|solutionrelative:infrastructure\\repository\\userrepositorio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5872AEB3-BAA3-FE31-B0EB-0FB6DBEDCF83}|Infrastructure\\Infrastructure.csproj|c:\\area3\\proyectopresentacion\\projectback\\backend-clean\\infrastructure\\repository\\contractrepositorio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5872AEB3-BAA3-FE31-B0EB-0FB6DBEDCF83}|Infrastructure\\Infrastructure.csproj|solutionrelative:infrastructure\\repository\\contractrepositorio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5872AEB3-BAA3-FE31-B0EB-0FB6DBEDCF83}|Infrastructure\\Infrastructure.csproj|c:\\area3\\proyectopresentacion\\projectback\\backend-clean\\infrastructure\\repository\\artistrepositorio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5872AEB3-BAA3-FE31-B0EB-0FB6DBEDCF83}|Infrastructure\\Infrastructure.csproj|solutionrelative:infrastructure\\repository\\artistrepositorio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9A7585DB-CC49-DBBC-4590-CF5DCE845996}|Aplication\\Aplication.csproj|c:\\area3\\proyectopresentacion\\projectback\\backend-clean\\aplication\\mapping\\mappingprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9A7585DB-CC49-DBBC-4590-CF5DCE845996}|Aplication\\Aplication.csproj|solutionrelative:aplication\\mapping\\mappingprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9A7585DB-CC49-DBBC-4590-CF5DCE845996}|Aplication\\Aplication.csproj|c:\\area3\\proyectopresentacion\\projectback\\backend-clean\\aplication\\usecases\\artist\\updateartistusecase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9A7585DB-CC49-DBBC-4590-CF5DCE845996}|Aplication\\Aplication.csproj|solutionrelative:aplication\\usecases\\artist\\updateartistusecase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9A7585DB-CC49-DBBC-4590-CF5DCE845996}|Aplication\\Aplication.csproj|c:\\area3\\proyectopresentacion\\projectback\\backend-clean\\aplication\\usecases\\artist\\createartistusecase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9A7585DB-CC49-DBBC-4590-CF5DCE845996}|Aplication\\Aplication.csproj|solutionrelative:aplication\\usecases\\artist\\createartistusecase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9A7585DB-CC49-DBBC-4590-CF5DCE845996}|Aplication\\Aplication.csproj|c:\\area3\\proyectopresentacion\\projectback\\backend-clean\\aplication\\usecases\\user\\updateuserusecase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9A7585DB-CC49-DBBC-4590-CF5DCE845996}|Aplication\\Aplication.csproj|solutionrelative:aplication\\usecases\\user\\updateuserusecase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9A7585DB-CC49-DBBC-4590-CF5DCE845996}|Aplication\\Aplication.csproj|c:\\area3\\proyectopresentacion\\projectback\\backend-clean\\aplication\\usecases\\user\\createuserusecase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9A7585DB-CC49-DBBC-4590-CF5DCE845996}|Aplication\\Aplication.csproj|solutionrelative:aplication\\usecases\\user\\createuserusecase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8D6B33C5-CEE1-20B5-A207-99CBB61F699C}|WebAPI\\WebAPI.csproj|c:\\area3\\proyectopresentacion\\projectback\\backend-clean\\webapi\\controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8D6B33C5-CEE1-20B5-A207-99CBB61F699C}|WebAPI\\WebAPI.csproj|solutionrelative:webapi\\controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8D6B33C5-CEE1-20B5-A207-99CBB61F699C}|WebAPI\\WebAPI.csproj|c:\\area3\\proyectopresentacion\\projectback\\backend-clean\\webapi\\controllers\\contractcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8D6B33C5-CEE1-20B5-A207-99CBB61F699C}|WebAPI\\WebAPI.csproj|solutionrelative:webapi\\controllers\\contractcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5872AEB3-BAA3-FE31-B0EB-0FB6DBEDCF83}|Infrastructure\\Infrastructure.csproj|c:\\area3\\proyectopresentacion\\projectback\\backend-clean\\infrastructure\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5872AEB3-BAA3-FE31-B0EB-0FB6DBEDCF83}|Infrastructure\\Infrastructure.csproj|solutionrelative:infrastructure\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5872AEB3-BAA3-FE31-B0EB-0FB6DBEDCF83}|Infrastructure\\Infrastructure.csproj|c:\\area3\\proyectopresentacion\\projectback\\backend-clean\\infrastructure\\migrations\\20260106225123_inicial.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5872AEB3-BAA3-FE31-B0EB-0FB6DBEDCF83}|Infrastructure\\Infrastructure.csproj|solutionrelative:infrastructure\\migrations\\20260106225123_inicial.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8D6B33C5-CEE1-20B5-A207-99CBB61F699C}|WebAPI\\WebAPI.csproj|c:\\area3\\proyectopresentacion\\projectback\\backend-clean\\webapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{8D6B33C5-CEE1-20B5-A207-99CBB61F699C}|WebAPI\\WebAPI.csproj|solutionrelative:webapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8D6B33C5-CEE1-20B5-A207-99CBB61F699C}|WebAPI\\WebAPI.csproj|c:\\area3\\proyectopresentacion\\projectback\\backend-clean\\webapi\\webapi.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{8D6B33C5-CEE1-20B5-A207-99CBB61F699C}|WebAPI\\WebAPI.csproj|solutionrelative:webapi\\webapi.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5872AEB3-BAA3-FE31-B0EB-0FB6DBEDCF83}|Infrastructure\\Infrastructure.csproj|c:\\area3\\proyectopresentacion\\projectback\\backend-clean\\infrastructure\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5872AEB3-BAA3-FE31-B0EB-0FB6DBEDCF83}|Infrastructure\\Infrastructure.csproj|solutionrelative:infrastructure\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E528BBC3-1C26-8C35-F682-23718816ADCD}|Domain\\Domain.csproj|c:\\area3\\proyectopresentacion\\projectback\\backend-clean\\domain\\interfaces\\iuserrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E528BBC3-1C26-8C35-F682-23718816ADCD}|Domain\\Domain.csproj|solutionrelative:domain\\interfaces\\iuserrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E528BBC3-1C26-8C35-F682-23718816ADCD}|Domain\\Domain.csproj|c:\\area3\\proyectopresentacion\\projectback\\backend-clean\\domain\\interfaces\\iartistcardrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E528BBC3-1C26-8C35-F682-23718816ADCD}|Domain\\Domain.csproj|solutionrelative:domain\\interfaces\\iartistcardrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5872AEB3-BAA3-FE31-B0EB-0FB6DBEDCF83}|Infrastructure\\Infrastructure.csproj|c:\\area3\\proyectopresentacion\\projectback\\backend-clean\\infrastructure\\infrastructure.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{5872AEB3-BAA3-FE31-B0EB-0FB6DBEDCF83}|Infrastructure\\Infrastructure.csproj|solutionrelative:infrastructure\\infrastructure.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9A7585DB-CC49-DBBC-4590-CF5DCE845996}|Aplication\\Aplication.csproj|c:\\area3\\proyectopresentacion\\projectback\\backend-clean\\aplication\\usecases\\contracts\\deletecontractusecase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9A7585DB-CC49-DBBC-4590-CF5DCE845996}|Aplication\\Aplication.csproj|solutionrelative:aplication\\usecases\\contracts\\deletecontractusecase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9A7585DB-CC49-DBBC-4590-CF5DCE845996}|Aplication\\Aplication.csproj|c:\\area3\\proyectopresentacion\\projectback\\backend-clean\\aplication\\usecases\\contracts\\createcontractusecase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9A7585DB-CC49-DBBC-4590-CF5DCE845996}|Aplication\\Aplication.csproj|solutionrelative:aplication\\usecases\\contracts\\createcontractusecase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9A7585DB-CC49-DBBC-4590-CF5DCE845996}|Aplication\\Aplication.csproj|c:\\area3\\proyectopresentacion\\projectback\\backend-clean\\aplication\\usecases\\user\\deleteuserusecase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9A7585DB-CC49-DBBC-4590-CF5DCE845996}|Aplication\\Aplication.csproj|solutionrelative:aplication\\usecases\\user\\deleteuserusecase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9A7585DB-CC49-DBBC-4590-CF5DCE845996}|Aplication\\Aplication.csproj|c:\\area3\\proyectopresentacion\\projectback\\backend-clean\\aplication\\usecases\\artist\\deleteartistusecase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9A7585DB-CC49-DBBC-4590-CF5DCE845996}|Aplication\\Aplication.csproj|solutionrelative:aplication\\usecases\\artist\\deleteartistusecase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E528BBC3-1C26-8C35-F682-23718816ADCD}|Domain\\Domain.csproj|c:\\area3\\proyectopresentacion\\projectback\\backend-clean\\domain\\domain.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{E528BBC3-1C26-8C35-F682-23718816ADCD}|Domain\\Domain.csproj|solutionrelative:domain\\domain.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9A7585DB-CC49-DBBC-4590-CF5DCE845996}|Aplication\\Aplication.csproj|c:\\area3\\proyectopresentacion\\projectback\\backend-clean\\aplication\\dtos\\contractresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9A7585DB-CC49-DBBC-4590-CF5DCE845996}|Aplication\\Aplication.csproj|solutionrelative:aplication\\dtos\\contractresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9A7585DB-CC49-DBBC-4590-CF5DCE845996}|Aplication\\Aplication.csproj|c:\\area3\\proyectopresentacion\\projectback\\backend-clean\\aplication\\dtos\\createcontractdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9A7585DB-CC49-DBBC-4590-CF5DCE845996}|Aplication\\Aplication.csproj|solutionrelative:aplication\\dtos\\createcontractdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9A7585DB-CC49-DBBC-4590-CF5DCE845996}|Aplication\\Aplication.csproj|c:\\area3\\proyectopresentacion\\projectback\\backend-clean\\aplication\\dtos\\updateuserdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9A7585DB-CC49-DBBC-4590-CF5DCE845996}|Aplication\\Aplication.csproj|solutionrelative:aplication\\dtos\\updateuserdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9A7585DB-CC49-DBBC-4590-CF5DCE845996}|Aplication\\Aplication.csproj|c:\\area3\\proyectopresentacion\\projectback\\backend-clean\\aplication\\dtos\\updateartistdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9A7585DB-CC49-DBBC-4590-CF5DCE845996}|Aplication\\Aplication.csproj|solutionrelative:aplication\\dtos\\updateartistdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9A7585DB-CC49-DBBC-4590-CF5DCE845996}|Aplication\\Aplication.csproj|c:\\area3\\proyectopresentacion\\projectback\\backend-clean\\aplication\\dtos\\artistcardresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9A7585DB-CC49-DBBC-4590-CF5DCE845996}|Aplication\\Aplication.csproj|solutionrelative:aplication\\dtos\\artistcardresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9A7585DB-CC49-DBBC-4590-CF5DCE845996}|Aplication\\Aplication.csproj|c:\\area3\\proyectopresentacion\\projectback\\backend-clean\\aplication\\dtos\\createartistcarddto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9A7585DB-CC49-DBBC-4590-CF5DCE845996}|Aplication\\Aplication.csproj|solutionrelative:aplication\\dtos\\createartistcarddto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9A7585DB-CC49-DBBC-4590-CF5DCE845996}|Aplication\\Aplication.csproj|c:\\area3\\proyectopresentacion\\projectback\\backend-clean\\aplication\\dtos\\artistresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9A7585DB-CC49-DBBC-4590-CF5DCE845996}|Aplication\\Aplication.csproj|solutionrelative:aplication\\dtos\\artistresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9A7585DB-CC49-DBBC-4590-CF5DCE845996}|Aplication\\Aplication.csproj|c:\\area3\\proyectopresentacion\\projectback\\backend-clean\\aplication\\dtos\\createartistdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9A7585DB-CC49-DBBC-4590-CF5DCE845996}|Aplication\\Aplication.csproj|solutionrelative:aplication\\dtos\\createartistdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9A7585DB-CC49-DBBC-4590-CF5DCE845996}|Aplication\\Aplication.csproj|c:\\area3\\proyectopresentacion\\projectback\\backend-clean\\aplication\\dtos\\userresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9A7585DB-CC49-DBBC-4590-CF5DCE845996}|Aplication\\Aplication.csproj|solutionrelative:aplication\\dtos\\userresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9A7585DB-CC49-DBBC-4590-CF5DCE845996}|Aplication\\Aplication.csproj|c:\\area3\\proyectopresentacion\\projectback\\backend-clean\\aplication\\dtos\\createuserdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9A7585DB-CC49-DBBC-4590-CF5DCE845996}|Aplication\\Aplication.csproj|solutionrelative:aplication\\dtos\\createuserdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9A7585DB-CC49-DBBC-4590-CF5DCE845996}|Aplication\\Aplication.csproj|c:\\area3\\proyectopresentacion\\projectback\\backend-clean\\aplication\\dtos\\authresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9A7585DB-CC49-DBBC-4590-CF5DCE845996}|Aplication\\Aplication.csproj|solutionrelative:aplication\\dtos\\authresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9A7585DB-CC49-DBBC-4590-CF5DCE845996}|Aplication\\Aplication.csproj|c:\\area3\\proyectopresentacion\\projectback\\backend-clean\\aplication\\dtos\\logindto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9A7585DB-CC49-DBBC-4590-CF5DCE845996}|Aplication\\Aplication.csproj|solutionrelative:aplication\\dtos\\logindto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E528BBC3-1C26-8C35-F682-23718816ADCD}|Domain\\Domain.csproj|c:\\area3\\proyectopresentacion\\projectback\\backend-clean\\domain\\entities\\artist.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E528BBC3-1C26-8C35-F682-23718816ADCD}|Domain\\Domain.csproj|solutionrelative:domain\\entities\\artist.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9A7585DB-CC49-DBBC-4590-CF5DCE845996}|Aplication\\Aplication.csproj|c:\\area3\\proyectopresentacion\\projectback\\backend-clean\\aplication\\dtos\\userdtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9A7585DB-CC49-DBBC-4590-CF5DCE845996}|Aplication\\Aplication.csproj|solutionrelative:aplication\\dtos\\userdtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E528BBC3-1C26-8C35-F682-23718816ADCD}|Domain\\Domain.csproj|c:\\area3\\proyectopresentacion\\projectback\\backend-clean\\domain\\entities\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E528BBC3-1C26-8C35-F682-23718816ADCD}|Domain\\Domain.csproj|solutionrelative:domain\\entities\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9A7585DB-CC49-DBBC-4590-CF5DCE845996}|Aplication\\Aplication.csproj|c:\\area3\\proyectopresentacion\\projectback\\backend-clean\\aplication\\aplication.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{9A7585DB-CC49-DBBC-4590-CF5DCE845996}|Aplication\\Aplication.csproj|solutionrelative:aplication\\aplication.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E528BBC3-1C26-8C35-F682-23718816ADCD}|Domain\\Domain.csproj|c:\\area3\\proyectopresentacion\\projectback\\backend-clean\\domain\\entities\\contract.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E528BBC3-1C26-8C35-F682-23718816ADCD}|Domain\\Domain.csproj|solutionrelative:domain\\entities\\contract.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E528BBC3-1C26-8C35-F682-23718816ADCD}|Domain\\Domain.csproj|c:\\area3\\proyectopresentacion\\projectback\\backend-clean\\domain\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E528BBC3-1C26-8C35-F682-23718816ADCD}|Domain\\Domain.csproj|solutionrelative:domain\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E528BBC3-1C26-8C35-F682-23718816ADCD}|Domain\\Domain.csproj|c:\\area3\\proyectopresentacion\\projectback\\backend-clean\\domain\\entities\\artistcard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E528BBC3-1C26-8C35-F682-23718816ADCD}|Domain\\Domain.csproj|solutionrelative:domain\\entities\\artistcard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E528BBC3-1C26-8C35-F682-23718816ADCD}|Domain\\Domain.csproj|c:\\area3\\proyectopresentacion\\projectback\\backend-clean\\domain\\entities\\contractstatus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E528BBC3-1C26-8C35-F682-23718816ADCD}|Domain\\Domain.csproj|solutionrelative:domain\\entities\\contractstatus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9A7585DB-CC49-DBBC-4590-CF5DCE845996}|Aplication\\Aplication.csproj|c:\\area3\\proyectopresentacion\\projectback\\backend-clean\\aplication\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9A7585DB-CC49-DBBC-4590-CF5DCE845996}|Aplication\\Aplication.csproj|solutionrelative:aplication\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 329,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "IContractRepository.cs",
+              "DocumentMoniker": "C:\\area3\\PROYECTOPRESENTACION\\projectBack\\BACKEND-CLEAN\\Domain\\Interfaces\\IContractRepository.cs",
+              "RelativeDocumentMoniker": "Domain\\Interfaces\\IContractRepository.cs",
+              "ToolTip": "C:\\area3\\PROYECTOPRESENTACION\\projectBack\\BACKEND-CLEAN\\Domain\\Interfaces\\IContractRepository.cs",
+              "RelativeToolTip": "Domain\\Interfaces\\IContractRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-06T19:45:24.099Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ArtistController.cs",
+              "DocumentMoniker": "C:\\area3\\PROYECTOPRESENTACION\\projectBack\\BACKEND-CLEAN\\WebAPI\\Controllers\\ArtistController.cs",
+              "RelativeDocumentMoniker": "WebAPI\\Controllers\\ArtistController.cs",
+              "ToolTip": "C:\\area3\\PROYECTOPRESENTACION\\projectBack\\BACKEND-CLEAN\\WebAPI\\Controllers\\ArtistController.cs",
+              "RelativeToolTip": "WebAPI\\Controllers\\ArtistController.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAgwDcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-06T22:30:55.376Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\area3\\PROYECTOPRESENTACION\\projectBack\\BACKEND-CLEAN\\WebAPI\\Program.cs",
+              "RelativeDocumentMoniker": "WebAPI\\Program.cs",
+              "ToolTip": "C:\\area3\\PROYECTOPRESENTACION\\projectBack\\BACKEND-CLEAN\\WebAPI\\Program.cs",
+              "RelativeToolTip": "WebAPI\\Program.cs",
+              "ViewState": "AgIAADMAAAAAAAAAAAAIwFgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-06T22:41:32.02Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "IArtistRepository.cs",
+              "DocumentMoniker": "C:\\area3\\PROYECTOPRESENTACION\\projectBack\\BACKEND-CLEAN\\Domain\\Interfaces\\IArtistRepository.cs",
+              "RelativeDocumentMoniker": "Domain\\Interfaces\\IArtistRepository.cs",
+              "ToolTip": "C:\\area3\\PROYECTOPRESENTACION\\projectBack\\BACKEND-CLEAN\\Domain\\Interfaces\\IArtistRepository.cs",
+              "RelativeToolTip": "Domain\\Interfaces\\IArtistRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-06T19:44:18.741Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "GetArtistUseCase.cs",
+              "DocumentMoniker": "C:\\area3\\PROYECTOPRESENTACION\\projectBack\\BACKEND-CLEAN\\Aplication\\UseCases\\Artist\\GetArtistUseCase.cs",
+              "RelativeDocumentMoniker": "Aplication\\UseCases\\Artist\\GetArtistUseCase.cs",
+              "ToolTip": "C:\\area3\\PROYECTOPRESENTACION\\projectBack\\BACKEND-CLEAN\\Aplication\\UseCases\\Artist\\GetArtistUseCase.cs",
+              "RelativeToolTip": "Aplication\\UseCases\\Artist\\GetArtistUseCase.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-06T23:06:52.98Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "GetContractUseCase.cs",
+              "DocumentMoniker": "C:\\area3\\PROYECTOPRESENTACION\\projectBack\\BACKEND-CLEAN\\Aplication\\UseCases\\Contracts\\GetContractUseCase.cs",
+              "RelativeDocumentMoniker": "Aplication\\UseCases\\Contracts\\GetContractUseCase.cs",
+              "ToolTip": "C:\\area3\\PROYECTOPRESENTACION\\projectBack\\BACKEND-CLEAN\\Aplication\\UseCases\\Contracts\\GetContractUseCase.cs",
+              "RelativeToolTip": "Aplication\\UseCases\\Contracts\\GetContractUseCase.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-06T23:08:15.499Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "GetUserUseCase.cs",
+              "DocumentMoniker": "C:\\area3\\PROYECTOPRESENTACION\\projectBack\\BACKEND-CLEAN\\Aplication\\UseCases\\User\\GetUserUseCase.cs",
+              "RelativeDocumentMoniker": "Aplication\\UseCases\\User\\GetUserUseCase.cs",
+              "ToolTip": "C:\\area3\\PROYECTOPRESENTACION\\projectBack\\BACKEND-CLEAN\\Aplication\\UseCases\\User\\GetUserUseCase.cs",
+              "RelativeToolTip": "Aplication\\UseCases\\User\\GetUserUseCase.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-06T23:07:41.759Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "UserRepositorio.cs",
+              "DocumentMoniker": "C:\\area3\\PROYECTOPRESENTACION\\projectBack\\BACKEND-CLEAN\\Infrastructure\\Repository\\UserRepositorio.cs",
+              "RelativeDocumentMoniker": "Infrastructure\\Repository\\UserRepositorio.cs",
+              "ToolTip": "C:\\area3\\PROYECTOPRESENTACION\\projectBack\\BACKEND-CLEAN\\Infrastructure\\Repository\\UserRepositorio.cs",
+              "RelativeToolTip": "Infrastructure\\Repository\\UserRepositorio.cs",
+              "ViewState": "AgIAAB8AAAAAAAAAAAAQwDsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-06T21:54:47.775Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "ContractRepositorio.cs",
+              "DocumentMoniker": "C:\\area3\\PROYECTOPRESENTACION\\projectBack\\BACKEND-CLEAN\\Infrastructure\\Repository\\ContractRepositorio.cs",
+              "RelativeDocumentMoniker": "Infrastructure\\Repository\\ContractRepositorio.cs",
+              "ToolTip": "C:\\area3\\PROYECTOPRESENTACION\\projectBack\\BACKEND-CLEAN\\Infrastructure\\Repository\\ContractRepositorio.cs",
+              "RelativeToolTip": "Infrastructure\\Repository\\ContractRepositorio.cs",
+              "ViewState": "AgIAACQAAAAAAAAAAAAAAD8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-06T22:24:50.347Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "ArtistRepositorio.cs",
+              "DocumentMoniker": "C:\\area3\\PROYECTOPRESENTACION\\projectBack\\BACKEND-CLEAN\\Infrastructure\\Repository\\ArtistRepositorio.cs",
+              "RelativeDocumentMoniker": "Infrastructure\\Repository\\ArtistRepositorio.cs",
+              "ToolTip": "C:\\area3\\PROYECTOPRESENTACION\\projectBack\\BACKEND-CLEAN\\Infrastructure\\Repository\\ArtistRepositorio.cs",
+              "RelativeToolTip": "Infrastructure\\Repository\\ArtistRepositorio.cs",
+              "ViewState": "AgIAAB8AAAAAAAAAAAAQwDsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-06T22:24:09.98Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "MappingProfile.cs",
+              "DocumentMoniker": "C:\\area3\\PROYECTOPRESENTACION\\projectBack\\BACKEND-CLEAN\\Aplication\\Mapping\\MappingProfile.cs",
+              "RelativeDocumentMoniker": "Aplication\\Mapping\\MappingProfile.cs",
+              "ToolTip": "C:\\area3\\PROYECTOPRESENTACION\\projectBack\\BACKEND-CLEAN\\Aplication\\Mapping\\MappingProfile.cs",
+              "RelativeToolTip": "Aplication\\Mapping\\MappingProfile.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-06T19:53:29.519Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "UpdateArtistUseCase.cs",
+              "DocumentMoniker": "C:\\area3\\PROYECTOPRESENTACION\\projectBack\\BACKEND-CLEAN\\Aplication\\UseCases\\Artist\\UpdateArtistUseCase.cs",
+              "RelativeDocumentMoniker": "Aplication\\UseCases\\Artist\\UpdateArtistUseCase.cs",
+              "ToolTip": "C:\\area3\\PROYECTOPRESENTACION\\projectBack\\BACKEND-CLEAN\\Aplication\\UseCases\\Artist\\UpdateArtistUseCase.cs",
+              "RelativeToolTip": "Aplication\\UseCases\\Artist\\UpdateArtistUseCase.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAswB4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-06T21:25:57.785Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "UpdateUserUseCase.cs",
+              "DocumentMoniker": "C:\\area3\\PROYECTOPRESENTACION\\projectBack\\BACKEND-CLEAN\\Aplication\\UseCases\\User\\UpdateUserUseCase.cs",
+              "RelativeDocumentMoniker": "Aplication\\UseCases\\User\\UpdateUserUseCase.cs",
+              "ToolTip": "C:\\area3\\PROYECTOPRESENTACION\\projectBack\\BACKEND-CLEAN\\Aplication\\UseCases\\User\\UpdateUserUseCase.cs",
+              "RelativeToolTip": "Aplication\\UseCases\\User\\UpdateUserUseCase.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-06T21:38:26.408Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "CreateArtistUseCase.cs",
+              "DocumentMoniker": "C:\\area3\\PROYECTOPRESENTACION\\projectBack\\BACKEND-CLEAN\\Aplication\\UseCases\\Artist\\CreateArtistUseCase.cs",
+              "RelativeDocumentMoniker": "Aplication\\UseCases\\Artist\\CreateArtistUseCase.cs",
+              "ToolTip": "C:\\area3\\PROYECTOPRESENTACION\\projectBack\\BACKEND-CLEAN\\Aplication\\UseCases\\Artist\\CreateArtistUseCase.cs",
+              "RelativeToolTip": "Aplication\\UseCases\\Artist\\CreateArtistUseCase.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-06T20:26:18.867Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "CreateUserUseCase.cs",
+              "DocumentMoniker": "C:\\area3\\PROYECTOPRESENTACION\\projectBack\\BACKEND-CLEAN\\Aplication\\UseCases\\User\\CreateUserUseCase.cs",
+              "RelativeDocumentMoniker": "Aplication\\UseCases\\User\\CreateUserUseCase.cs",
+              "ToolTip": "C:\\area3\\PROYECTOPRESENTACION\\projectBack\\BACKEND-CLEAN\\Aplication\\UseCases\\User\\CreateUserUseCase.cs",
+              "RelativeToolTip": "Aplication\\UseCases\\User\\CreateUserUseCase.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-06T21:25:35.397Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "UserController.cs",
+              "DocumentMoniker": "C:\\area3\\PROYECTOPRESENTACION\\projectBack\\BACKEND-CLEAN\\WebAPI\\Controllers\\UserController.cs",
+              "RelativeDocumentMoniker": "WebAPI\\Controllers\\UserController.cs",
+              "ToolTip": "C:\\area3\\PROYECTOPRESENTACION\\projectBack\\BACKEND-CLEAN\\WebAPI\\Controllers\\UserController.cs",
+              "RelativeToolTip": "WebAPI\\Controllers\\UserController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-06T22:05:21.191Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "ContractController.cs",
+              "DocumentMoniker": "C:\\area3\\PROYECTOPRESENTACION\\projectBack\\BACKEND-CLEAN\\WebAPI\\Controllers\\ContractController.cs",
+              "RelativeDocumentMoniker": "WebAPI\\Controllers\\ContractController.cs",
+              "ToolTip": "C:\\area3\\PROYECTOPRESENTACION\\projectBack\\BACKEND-CLEAN\\WebAPI\\Controllers\\ContractController.cs",
+              "RelativeToolTip": "WebAPI\\Controllers\\ContractController.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAwwC0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-06T22:31:29.267Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Class1.cs",
+              "DocumentMoniker": "C:\\area3\\PROYECTOPRESENTACION\\projectBack\\BACKEND-CLEAN\\Infrastructure\\Class1.cs",
+              "RelativeDocumentMoniker": "Infrastructure\\Class1.cs",
+              "ToolTip": "C:\\area3\\PROYECTOPRESENTACION\\projectBack\\BACKEND-CLEAN\\Infrastructure\\Class1.cs",
+              "RelativeToolTip": "Infrastructure\\Class1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-06T19:12:39.95Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "WebAPI.csproj",
+              "DocumentMoniker": "C:\\area3\\PROYECTOPRESENTACION\\projectBack\\BACKEND-CLEAN\\WebAPI\\WebAPI.csproj",
+              "RelativeDocumentMoniker": "WebAPI\\WebAPI.csproj",
+              "ToolTip": "C:\\area3\\PROYECTOPRESENTACION\\projectBack\\BACKEND-CLEAN\\WebAPI\\WebAPI.csproj",
+              "RelativeToolTip": "WebAPI\\WebAPI.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-01-06T19:17:06.493Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "20260106225123_Inicial.cs",
+              "DocumentMoniker": "C:\\area3\\PROYECTOPRESENTACION\\projectBack\\BACKEND-CLEAN\\Infrastructure\\Migrations\\20260106225123_Inicial.cs",
+              "RelativeDocumentMoniker": "Infrastructure\\Migrations\\20260106225123_Inicial.cs",
+              "ToolTip": "C:\\area3\\PROYECTOPRESENTACION\\projectBack\\BACKEND-CLEAN\\Infrastructure\\Migrations\\20260106225123_Inicial.cs",
+              "RelativeToolTip": "Infrastructure\\Migrations\\20260106225123_Inicial.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-06T22:51:24.45Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\area3\\PROYECTOPRESENTACION\\projectBack\\BACKEND-CLEAN\\WebAPI\\appsettings.json",
+              "RelativeDocumentMoniker": "WebAPI\\appsettings.json",
+              "ToolTip": "C:\\area3\\PROYECTOPRESENTACION\\projectBack\\BACKEND-CLEAN\\WebAPI\\appsettings.json",
+              "RelativeToolTip": "WebAPI\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-01-06T22:33:37.707Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "AppDBContext.cs",
+              "DocumentMoniker": "C:\\area3\\PROYECTOPRESENTACION\\projectBack\\BACKEND-CLEAN\\Infrastructure\\Data\\AppDBContext.cs",
+              "RelativeDocumentMoniker": "Infrastructure\\Data\\AppDBContext.cs",
+              "ToolTip": "C:\\area3\\PROYECTOPRESENTACION\\projectBack\\BACKEND-CLEAN\\Infrastructure\\Data\\AppDBContext.cs",
+              "RelativeToolTip": "Infrastructure\\Data\\AppDBContext.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAYAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-06T21:49:17.399Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "IUserRepository.cs",
+              "DocumentMoniker": "C:\\area3\\PROYECTOPRESENTACION\\projectBack\\BACKEND-CLEAN\\Domain\\Interfaces\\IUserRepository.cs",
+              "RelativeDocumentMoniker": "Domain\\Interfaces\\IUserRepository.cs",
+              "ToolTip": "C:\\area3\\PROYECTOPRESENTACION\\projectBack\\BACKEND-CLEAN\\Domain\\Interfaces\\IUserRepository.cs",
+              "RelativeToolTip": "Domain\\Interfaces\\IUserRepository.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABEAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-06T19:40:26.12Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "IArtistCardRepository.cs",
+              "DocumentMoniker": "C:\\area3\\PROYECTOPRESENTACION\\projectBack\\BACKEND-CLEAN\\Domain\\Interfaces\\IArtistCardRepository.cs",
+              "RelativeDocumentMoniker": "Domain\\Interfaces\\IArtistCardRepository.cs",
+              "ToolTip": "C:\\area3\\PROYECTOPRESENTACION\\projectBack\\BACKEND-CLEAN\\Domain\\Interfaces\\IArtistCardRepository.cs",
+              "RelativeToolTip": "Domain\\Interfaces\\IArtistCardRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-06T19:44:51.776Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "Infrastructure",
+              "DocumentMoniker": "C:\\area3\\PROYECTOPRESENTACION\\projectBack\\BACKEND-CLEAN\\Infrastructure\\Infrastructure.csproj",
+              "RelativeDocumentMoniker": "Infrastructure\\Infrastructure.csproj",
+              "ToolTip": "C:\\area3\\PROYECTOPRESENTACION\\projectBack\\BACKEND-CLEAN\\Infrastructure\\Infrastructure.csproj",
+              "RelativeToolTip": "Infrastructure\\Infrastructure.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-01-06T21:48:56.141Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "Domain",
+              "DocumentMoniker": "C:\\area3\\PROYECTOPRESENTACION\\projectBack\\BACKEND-CLEAN\\Domain\\Domain.csproj",
+              "RelativeDocumentMoniker": "Domain\\Domain.csproj",
+              "ToolTip": "C:\\area3\\PROYECTOPRESENTACION\\projectBack\\BACKEND-CLEAN\\Domain\\Domain.csproj",
+              "RelativeToolTip": "Domain\\Domain.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-01-06T21:40:17.081Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "DeleteContractUseCase.cs",
+              "DocumentMoniker": "C:\\area3\\PROYECTOPRESENTACION\\projectBack\\BACKEND-CLEAN\\Aplication\\UseCases\\Contracts\\DeleteContractUseCase.cs",
+              "RelativeDocumentMoniker": "Aplication\\UseCases\\Contracts\\DeleteContractUseCase.cs",
+              "ToolTip": "C:\\area3\\PROYECTOPRESENTACION\\projectBack\\BACKEND-CLEAN\\Aplication\\UseCases\\Contracts\\DeleteContractUseCase.cs",
+              "RelativeToolTip": "Aplication\\UseCases\\Contracts\\DeleteContractUseCase.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-06T21:41:29.302Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "DeleteUserUseCase.cs",
+              "DocumentMoniker": "C:\\area3\\PROYECTOPRESENTACION\\projectBack\\BACKEND-CLEAN\\Aplication\\UseCases\\User\\DeleteUserUseCase.cs",
+              "RelativeDocumentMoniker": "Aplication\\UseCases\\User\\DeleteUserUseCase.cs",
+              "ToolTip": "C:\\area3\\PROYECTOPRESENTACION\\projectBack\\BACKEND-CLEAN\\Aplication\\UseCases\\User\\DeleteUserUseCase.cs",
+              "RelativeToolTip": "Aplication\\UseCases\\User\\DeleteUserUseCase.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-06T21:38:54.739Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "CreateContractUseCase.cs",
+              "DocumentMoniker": "C:\\area3\\PROYECTOPRESENTACION\\projectBack\\BACKEND-CLEAN\\Aplication\\UseCases\\Contracts\\CreateContractUseCase.cs",
+              "RelativeDocumentMoniker": "Aplication\\UseCases\\Contracts\\CreateContractUseCase.cs",
+              "ToolTip": "C:\\area3\\PROYECTOPRESENTACION\\projectBack\\BACKEND-CLEAN\\Aplication\\UseCases\\Contracts\\CreateContractUseCase.cs",
+              "RelativeToolTip": "Aplication\\UseCases\\Contracts\\CreateContractUseCase.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAADwvyAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-06T21:26:34.725Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "DeleteArtistUseCase.cs",
+              "DocumentMoniker": "C:\\area3\\PROYECTOPRESENTACION\\projectBack\\BACKEND-CLEAN\\Aplication\\UseCases\\Artist\\DeleteArtistUseCase.cs",
+              "RelativeDocumentMoniker": "Aplication\\UseCases\\Artist\\DeleteArtistUseCase.cs",
+              "ToolTip": "C:\\area3\\PROYECTOPRESENTACION\\projectBack\\BACKEND-CLEAN\\Aplication\\UseCases\\Artist\\DeleteArtistUseCase.cs",
+              "RelativeToolTip": "Aplication\\UseCases\\Artist\\DeleteArtistUseCase.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-06T21:39:35.636Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "ContractResponseDto.cs",
+              "DocumentMoniker": "C:\\area3\\PROYECTOPRESENTACION\\projectBack\\BACKEND-CLEAN\\Aplication\\DTOs\\ContractResponseDto.cs",
+              "RelativeDocumentMoniker": "Aplication\\DTOs\\ContractResponseDto.cs",
+              "ToolTip": "C:\\area3\\PROYECTOPRESENTACION\\projectBack\\BACKEND-CLEAN\\Aplication\\DTOs\\ContractResponseDto.cs",
+              "RelativeToolTip": "Aplication\\DTOs\\ContractResponseDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-06T20:12:27.309Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "CreateContractDto.cs",
+              "DocumentMoniker": "C:\\area3\\PROYECTOPRESENTACION\\projectBack\\BACKEND-CLEAN\\Aplication\\DTOs\\CreateContractDto.cs",
+              "RelativeDocumentMoniker": "Aplication\\DTOs\\CreateContractDto.cs",
+              "ToolTip": "C:\\area3\\PROYECTOPRESENTACION\\projectBack\\BACKEND-CLEAN\\Aplication\\DTOs\\CreateContractDto.cs",
+              "RelativeToolTip": "Aplication\\DTOs\\CreateContractDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-06T20:12:05.25Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "UpdateUserDto.cs",
+              "DocumentMoniker": "C:\\area3\\PROYECTOPRESENTACION\\projectBack\\BACKEND-CLEAN\\Aplication\\DTOs\\UpdateUserDto.cs",
+              "RelativeDocumentMoniker": "Aplication\\DTOs\\UpdateUserDto.cs",
+              "ToolTip": "C:\\area3\\PROYECTOPRESENTACION\\projectBack\\BACKEND-CLEAN\\Aplication\\DTOs\\UpdateUserDto.cs",
+              "RelativeToolTip": "Aplication\\DTOs\\UpdateUserDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-06T21:34:08.137Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "UpdateArtistDto.cs",
+              "DocumentMoniker": "C:\\area3\\PROYECTOPRESENTACION\\projectBack\\BACKEND-CLEAN\\Aplication\\DTOs\\UpdateArtistDto.cs",
+              "RelativeDocumentMoniker": "Aplication\\DTOs\\UpdateArtistDto.cs",
+              "ToolTip": "C:\\area3\\PROYECTOPRESENTACION\\projectBack\\BACKEND-CLEAN\\Aplication\\DTOs\\UpdateArtistDto.cs",
+              "RelativeToolTip": "Aplication\\DTOs\\UpdateArtistDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-06T21:34:48.365Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "ArtistCardResponseDto.cs",
+              "DocumentMoniker": "C:\\area3\\PROYECTOPRESENTACION\\projectBack\\BACKEND-CLEAN\\Aplication\\DTOs\\ArtistCardResponseDto.cs",
+              "RelativeDocumentMoniker": "Aplication\\DTOs\\ArtistCardResponseDto.cs",
+              "ToolTip": "C:\\area3\\PROYECTOPRESENTACION\\projectBack\\BACKEND-CLEAN\\Aplication\\DTOs\\ArtistCardResponseDto.cs",
+              "RelativeToolTip": "Aplication\\DTOs\\ArtistCardResponseDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-06T20:11:49.531Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "CreateArtistCardDto.cs",
+              "DocumentMoniker": "C:\\area3\\PROYECTOPRESENTACION\\projectBack\\BACKEND-CLEAN\\Aplication\\DTOs\\CreateArtistCardDto.cs",
+              "RelativeDocumentMoniker": "Aplication\\DTOs\\CreateArtistCardDto.cs",
+              "ToolTip": "C:\\area3\\PROYECTOPRESENTACION\\projectBack\\BACKEND-CLEAN\\Aplication\\DTOs\\CreateArtistCardDto.cs",
+              "RelativeToolTip": "Aplication\\DTOs\\CreateArtistCardDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-06T20:11:33.084Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "ArtistResponseDto.cs",
+              "DocumentMoniker": "C:\\area3\\PROYECTOPRESENTACION\\projectBack\\BACKEND-CLEAN\\Aplication\\DTOs\\ArtistResponseDto.cs",
+              "RelativeDocumentMoniker": "Aplication\\DTOs\\ArtistResponseDto.cs",
+              "ToolTip": "C:\\area3\\PROYECTOPRESENTACION\\projectBack\\BACKEND-CLEAN\\Aplication\\DTOs\\ArtistResponseDto.cs",
+              "RelativeToolTip": "Aplication\\DTOs\\ArtistResponseDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-06T20:11:13.821Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "UserResponseDto.cs",
+              "DocumentMoniker": "C:\\area3\\PROYECTOPRESENTACION\\projectBack\\BACKEND-CLEAN\\Aplication\\DTOs\\UserResponseDto.cs",
+              "RelativeDocumentMoniker": "Aplication\\DTOs\\UserResponseDto.cs",
+              "ToolTip": "C:\\area3\\PROYECTOPRESENTACION\\projectBack\\BACKEND-CLEAN\\Aplication\\DTOs\\UserResponseDto.cs",
+              "RelativeToolTip": "Aplication\\DTOs\\UserResponseDto.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAQwA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-06T20:10:02.961Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "CreateArtistDto.cs",
+              "DocumentMoniker": "C:\\area3\\PROYECTOPRESENTACION\\projectBack\\BACKEND-CLEAN\\Aplication\\DTOs\\CreateArtistDto.cs",
+              "RelativeDocumentMoniker": "Aplication\\DTOs\\CreateArtistDto.cs",
+              "ToolTip": "C:\\area3\\PROYECTOPRESENTACION\\projectBack\\BACKEND-CLEAN\\Aplication\\DTOs\\CreateArtistDto.cs",
+              "RelativeToolTip": "Aplication\\DTOs\\CreateArtistDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-06T20:10:22.312Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "CreateUserDto.cs",
+              "DocumentMoniker": "C:\\area3\\PROYECTOPRESENTACION\\projectBack\\BACKEND-CLEAN\\Aplication\\DTOs\\CreateUserDto.cs",
+              "RelativeDocumentMoniker": "Aplication\\DTOs\\CreateUserDto.cs",
+              "ToolTip": "C:\\area3\\PROYECTOPRESENTACION\\projectBack\\BACKEND-CLEAN\\Aplication\\DTOs\\CreateUserDto.cs",
+              "RelativeToolTip": "Aplication\\DTOs\\CreateUserDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-06T20:09:32.242Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "AuthResponseDto.cs",
+              "DocumentMoniker": "C:\\area3\\PROYECTOPRESENTACION\\projectBack\\BACKEND-CLEAN\\Aplication\\DTOs\\AuthResponseDto.cs",
+              "RelativeDocumentMoniker": "Aplication\\DTOs\\AuthResponseDto.cs",
+              "ToolTip": "C:\\area3\\PROYECTOPRESENTACION\\projectBack\\BACKEND-CLEAN\\Aplication\\DTOs\\AuthResponseDto.cs",
+              "RelativeToolTip": "Aplication\\DTOs\\AuthResponseDto.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-06T20:12:57.847Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "LoginDto.cs",
+              "DocumentMoniker": "C:\\area3\\PROYECTOPRESENTACION\\projectBack\\BACKEND-CLEAN\\Aplication\\DTOs\\LoginDto.cs",
+              "RelativeDocumentMoniker": "Aplication\\DTOs\\LoginDto.cs",
+              "ToolTip": "C:\\area3\\PROYECTOPRESENTACION\\projectBack\\BACKEND-CLEAN\\Aplication\\DTOs\\LoginDto.cs",
+              "RelativeToolTip": "Aplication\\DTOs\\LoginDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-06T20:12:42.542Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "Artist.cs",
+              "DocumentMoniker": "C:\\area3\\PROYECTOPRESENTACION\\projectBack\\BACKEND-CLEAN\\Domain\\Entities\\Artist.cs",
+              "RelativeDocumentMoniker": "Domain\\Entities\\Artist.cs",
+              "ToolTip": "C:\\area3\\PROYECTOPRESENTACION\\projectBack\\BACKEND-CLEAN\\Domain\\Entities\\Artist.cs",
+              "RelativeToolTip": "Domain\\Entities\\Artist.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAA0AAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-06T19:24:04.683Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "UserDTOs.cs",
+              "DocumentMoniker": "C:\\area3\\PROYECTOPRESENTACION\\projectBack\\BACKEND-CLEAN\\Aplication\\DTOs\\UserDTOs.cs",
+              "RelativeDocumentMoniker": "Aplication\\DTOs\\UserDTOs.cs",
+              "ToolTip": "C:\\area3\\PROYECTOPRESENTACION\\projectBack\\BACKEND-CLEAN\\Aplication\\DTOs\\UserDTOs.cs",
+              "RelativeToolTip": "Aplication\\DTOs\\UserDTOs.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-06T19:52:23.382Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "User.cs",
+              "DocumentMoniker": "C:\\area3\\PROYECTOPRESENTACION\\projectBack\\BACKEND-CLEAN\\Domain\\Entities\\User.cs",
+              "RelativeDocumentMoniker": "Domain\\Entities\\User.cs",
+              "ToolTip": "C:\\area3\\PROYECTOPRESENTACION\\projectBack\\BACKEND-CLEAN\\Domain\\Entities\\User.cs",
+              "RelativeToolTip": "Domain\\Entities\\User.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAcwAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-06T19:23:33.44Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "Aplication.csproj",
+              "DocumentMoniker": "C:\\area3\\PROYECTOPRESENTACION\\projectBack\\BACKEND-CLEAN\\Aplication\\Aplication.csproj",
+              "RelativeDocumentMoniker": "Aplication\\Aplication.csproj",
+              "ToolTip": "C:\\area3\\PROYECTOPRESENTACION\\projectBack\\BACKEND-CLEAN\\Aplication\\Aplication.csproj",
+              "RelativeToolTip": "Aplication\\Aplication.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-01-06T19:16:18.642Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 46,
+              "Title": "Contract.cs",
+              "DocumentMoniker": "C:\\area3\\PROYECTOPRESENTACION\\projectBack\\BACKEND-CLEAN\\Domain\\Entities\\Contract.cs",
+              "RelativeDocumentMoniker": "Domain\\Entities\\Contract.cs",
+              "ToolTip": "C:\\area3\\PROYECTOPRESENTACION\\projectBack\\BACKEND-CLEAN\\Domain\\Entities\\Contract.cs",
+              "RelativeToolTip": "Domain\\Entities\\Contract.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAIBJwBIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-06T19:24:36.244Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 47,
+              "Title": "Class1.cs",
+              "DocumentMoniker": "C:\\area3\\PROYECTOPRESENTACION\\projectBack\\BACKEND-CLEAN\\Domain\\Class1.cs",
+              "RelativeDocumentMoniker": "Domain\\Class1.cs",
+              "ToolTip": "C:\\area3\\PROYECTOPRESENTACION\\projectBack\\BACKEND-CLEAN\\Domain\\Class1.cs",
+              "RelativeToolTip": "Domain\\Class1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-06T19:12:06.869Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 48,
+              "Title": "ArtistCard.cs",
+              "DocumentMoniker": "C:\\area3\\PROYECTOPRESENTACION\\projectBack\\BACKEND-CLEAN\\Domain\\Entities\\ArtistCard.cs",
+              "RelativeDocumentMoniker": "Domain\\Entities\\ArtistCard.cs",
+              "ToolTip": "C:\\area3\\PROYECTOPRESENTACION\\projectBack\\BACKEND-CLEAN\\Domain\\Entities\\ArtistCard.cs",
+              "RelativeToolTip": "Domain\\Entities\\ArtistCard.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAIBJwBIAAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-06T19:24:23.542Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 49,
+              "Title": "ContractStatus.cs",
+              "DocumentMoniker": "C:\\area3\\PROYECTOPRESENTACION\\projectBack\\BACKEND-CLEAN\\Domain\\Entities\\ContractStatus.cs",
+              "RelativeDocumentMoniker": "Domain\\Entities\\ContractStatus.cs",
+              "ToolTip": "C:\\area3\\PROYECTOPRESENTACION\\projectBack\\BACKEND-CLEAN\\Domain\\Entities\\ContractStatus.cs",
+              "RelativeToolTip": "Domain\\Entities\\ContractStatus.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-06T19:33:21.338Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 50,
+              "Title": "Class1.cs",
+              "DocumentMoniker": "C:\\area3\\PROYECTOPRESENTACION\\projectBack\\BACKEND-CLEAN\\Aplication\\Class1.cs",
+              "RelativeDocumentMoniker": "Aplication\\Class1.cs",
+              "ToolTip": "C:\\area3\\PROYECTOPRESENTACION\\projectBack\\BACKEND-CLEAN\\Aplication\\Class1.cs",
+              "RelativeToolTip": "Aplication\\Class1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-06T19:12:22.318Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+C:\area3\PROYECTOPRESENTACION\projectBack\BACKEND-CLEAN\Domain\bin\Debug\net8.0\Domain.deps.json
+C:\area3\PROYECTOPRESENTACION\projectBack\BACKEND-CLEAN\Domain\bin\Debug\net8.0\Domain.dll
+C:\area3\PROYECTOPRESENTACION\projectBack\BACKEND-CLEAN\Domain\bin\Debug\net8.0\Domain.pdb
+C:\area3\PROYECTOPRESENTACION\projectBack\BACKEND-CLEAN\Domain\obj\Debug\net8.0\Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\area3\PROYECTOPRESENTACION\projectBack\BACKEND-CLEAN\Domain\obj\Debug\net8.0\Domain.AssemblyInfoInputs.cache
+C:\area3\PROYECTOPRESENTACION\projectBack\BACKEND-CLEAN\Domain\obj\Debug\net8.0\Domain.AssemblyInfo.cs
+C:\area3\PROYECTOPRESENTACION\projectBack\BACKEND-CLEAN\Domain\obj\Debug\net8.0\Domain.csproj.CoreCompileInputs.cache
+C:\area3\PROYECTOPRESENTACION\projectBack\BACKEND-CLEAN\Domain\obj\Debug\net8.0\Domain.dll
+C:\area3\PROYECTOPRESENTACION\projectBack\BACKEND-CLEAN\Domain\obj\Debug\net8.0\refint\Domain.dll
+C:\area3\PROYECTOPRESENTACION\projectBack\BACKEND-CLEAN\Domain\obj\Debug\net8.0\Domain.pdb
+C:\area3\PROYECTOPRESENTACION\projectBack\BACKEND-CLEAN\Domain\obj\Debug\net8.0\ref\Domain.dll
+C:\area3\PROYECTOPRESENTACION\projectBack\BACKEND-CLEAN\Domain\bin\Debug\net8.0\Domain.runtimeconfig.json
+C:\area3\PROYECTOPRESENTACION\projectBack\BACKEND-CLEAN\Domain\obj\Debug\net8.0\Domain.csproj.AssemblyReference.cache
+C:\area3\PROYECTOPRESENTACION\projectBack\BACKEND-CLEAN\Domain\obj\Debug\net8.0\Domain.genruntimeconfig.cache
