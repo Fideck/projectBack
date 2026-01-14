@@ -1,0 +1,12 @@
+<nav class="navbar">
+  <div class="brand">
+    <span class="logo">ACBO</span>
+    <span class="subtitle">Artist Connection Bolivian</span>
+  </div>
+
+  <div class="user-info" *ngIf="user as u">
+    <span class="name">{{ u.name }}</span>
+    <span class="role">({{ u.role }})</span>
+    <button (click)="logout()">Cerrar sesión</button>
+  </div>
+</nav>

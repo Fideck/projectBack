@@ -39,7 +39,7 @@ namespace WebAPI.Controllers
         public async Task<IActionResult> Delete(Guid id)
         {
             await _delete.ExecuteAsync(id);
-            return NoContent();
+            return Ok("Se ha eliminado corectamente");
         }
     }
 }

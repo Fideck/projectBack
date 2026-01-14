@@ -43,14 +43,14 @@ namespace WebAPI.Controllers
         public async Task<IActionResult> Update(Guid id, UpdateUserDto dto)
         {
             await _updateUser.ExecuteAsync(id, dto);
-            return NoContent();
+            return Ok("Se ha modificado corectamente");
         }
 
         [HttpDelete("{id}")]
         public async Task<IActionResult> Delete(Guid id)
         {
             await _deleteUser.ExecuteAsync(id);
-            return NoContent();
+            return Ok("Se ha eliminado corectamente");
         }
     }
 }

@@ -1,0 +1,10 @@
+<h2>Artistas disponibles</h2>
+
+<div *ngFor="let a of artists" style="border:1px solid #ddd; padding:10px; margin-bottom:10px;">
+  <h3>{{a.stageName}}</h3>
+  <p>{{a.city}} - {{a.genre}}</p>
+
+  <button [routerLink]="['/client/contract', a.id]">
+    Contratar
+  </button>
+</div>

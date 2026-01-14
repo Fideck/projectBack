@@ -1,0 +1,32 @@
+<aside class="sidebar" *ngIf="user">
+
+  <!-- ADMIN MENU -->
+  <ul *ngIf="user.role === 'ADMIN'">
+    <li routerLink="/admin">Dashboard</li>
+    <li routerLink="/admin/users">Usuarios</li>
+    <li routerLink="/admin/artists">Artistas</li>
+    <li routerLink="/admin/contracts">Contratos</li>
+    <li routerLink="/admin/reports">Reportes</li>
+  </ul>
+
+  <!-- ARTIST MENU -->
+  <ul *ngIf="user.role === 'ARTIST'">
+    <li routerLink="/artist">Dashboard</li>
+    <li routerLink="/artist/profile">Mi Perfil</li>
+    <li routerLink="/artist/contracts">Contratos</li>
+
+    <!-- ✅ Publicaciones -->
+    <li routerLink="/posts/create">Crear Publicación</li>
+  </ul>
+
+  <!-- CLIENT MENU -->
+  <ul *ngIf="user.role === 'CLIENT'">
+    <li routerLink="/client">Dashboard</li>
+    <li routerLink="/client/artists">Buscar Artistas</li>
+    <li routerLink="/client/contracts">Mis Contratos</li>
+
+    <!-- ✅ Feed -->
+    <li routerLink="/posts/feed">Ver Feed</li>
+  </ul>
+
+</aside>

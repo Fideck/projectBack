@@ -1,0 +1,15 @@
+<h2>Usuarios</h2>
+
+<table mat-table [dataSource]="users">
+  <tr>
+    <th>Nombre</th>
+    <th>Email</th>
+    <th>Rol</th>
+  </tr>
+
+  <tr *ngFor="let u of users">
+    <td>{{u.name}}</td>
+    <td>{{u.email}}</td>
+    <td>{{u.role}}</td>
+  </tr>
+</table>

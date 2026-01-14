@@ -1,0 +1,19 @@
+<h2>Feed de Publicaciones</h2>
+
+<div *ngIf="loading">Cargando publicaciones...</div>
+
+<div class="post-card" *ngFor="let p of posts">
+  <div class="post-header">
+    <strong>{{ p.artistName }}</strong>
+    <span class="date">{{ p.createdAt | date:'short' }}</span>
+  </div>
+
+  <p>{{ p.content }}</p>
+
+  <img *ngIf="p.mediaUrl" [src]="p.mediaUrl" class="media" />
+
+  <div class="post-actions">
+    <button (click)="like(p.id)">❤️ Me gusta</button>
+    <span>{{ p.likes }} likes</span>
+  </div>
+</div>

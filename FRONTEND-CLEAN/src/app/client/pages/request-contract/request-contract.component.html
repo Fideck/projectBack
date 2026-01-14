@@ -1,0 +1,16 @@
+<h2>Solicitar contrato</h2>
+
+<label>Fecha</label>
+<input type="date" [(ngModel)]="eventDate" />
+
+<label>Hora inicio</label>
+<input type="time" [(ngModel)]="startTime" />
+
+<label>Hora fin</label>
+<input type="time" [(ngModel)]="endTime" />
+
+<label>Ciudad</label>
+<input placeholder="Ciudad" [(ngModel)]="city" />
+
+<br /><br />
+<button (click)="request()">Enviar solicitud</button>
