@@ -1,30 +1,47 @@
 import { Injectable } from '@angular/core';
 import { HttpClient } from '@angular/common/http';
 import { environment } from '../../../environments/environment';
-import { Artist } from '../models/artist.model';
+import { Observable } from 'rxjs';
 
-@Injectable({
-  providedIn: 'root'
-})
+export interface ArtistDto {
+  id: string;
+  stageName: string;
+  genre: string;
+  city: string;
+  biography: string;
+}
+
+export interface CreateArtistDto {
+  stageName: string;
+  genre: string;
+  city: string;
+  biography: string;
+}
+
+@Injectable({ providedIn: 'root' })
 export class ArtistService {
 
-  private apiUrl = environment.apiUrl + '/artists';
+  private apiUrl = `${environment.apiUrl}/artists`;
 
   constructor(private http: HttpClient) {}
 
-  getAll() {
-    return this.http.get<Artist[]>(this.apiUrl);
+ 
+  getAll(): Observable<ArtistDto[]> {
+    return this.http.get<ArtistDto[]>(this.apiUrl);
   }
 
-  getById(id: string) {
-    return this.http.get<Artist>(`${this.apiUrl}/${id}`);
+
+  createArtist(data: CreateArtistDto): Observable<any> {
+    return this.http.post(this.apiUrl, data);
   }
 
-  create(artist: Artist) {
-    return this.http.post(this.apiUrl, artist);
+
+  getById(id: string): Observable<ArtistDto> {
+    return this.http.get<ArtistDto>(`${this.apiUrl}/${id}`);
   }
 
-  update(id: string, artist: Artist) {
-    return this.http.put(`${this.apiUrl}/${id}`, artist);
+
+  update(id: string, data: ArtistDto): Observable<any> {
+    return this.http.put(`${this.apiUrl}/${id}`, data);
   }
 }

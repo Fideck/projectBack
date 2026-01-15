@@ -1,7 +1,7 @@
 import { Injectable } from '@angular/core';
 import { HttpClient } from '@angular/common/http';
-import { Observable } from 'rxjs';
 import { environment } from '../../../environments/environment';
+import { Observable } from 'rxjs';
 
 export interface CreateContractDto {
   artistId: string;
@@ -11,11 +11,8 @@ export interface CreateContractDto {
   city: string;
 }
 
-@Injectable({
-  providedIn: 'root'
-})
+@Injectable({ providedIn: 'root' })
 export class ContractService {
-
   private apiUrl = `${environment.apiUrl}/contracts`;
 
   constructor(private http: HttpClient) {}

@@ -1,19 +1,35 @@
-import { inject } from '@angular/core';
-import { CanActivateFn, Router } from '@angular/router';
+import { Injectable } from '@angular/core';
+import { CanActivate, ActivatedRouteSnapshot, Router } from '@angular/router';
 import { AuthService } from '../../auth/services/auth.service';
 
-export const roleGuard: CanActivateFn = (route) => {
+@Injectable({
+  providedIn: 'root'
+})
+export class RoleGuard implements CanActivate {
 
-  const authService = inject(AuthService);
-  const router = inject(Router);
+  constructor(
+    private authService: AuthService,
+    private router: Router
+  ) {}
 
-  const user = authService.getCurrentUser();
-  const expectedRole = route.data['role'];
+  canActivate(route: ActivatedRouteSnapshot): boolean {
 
-  if (!user || user.role !== expectedRole) {
-    router.navigate(['/login']);
-    return false;
+    const expectedRole = route.data['role'];
+    const user = this.authService.getCurrentUser();
+
+
+    if (!user) {
+      this.router.navigate(['/login']);
+      return false;
+    }
+
+
+    if (user.role !== expectedRole) {
+      alert('Acceso denegado: no tienes permisos');
+      this.router.navigate(['/login']);
+      return false;
+    }
+
+    return true;
   }
-
-  return true;
-};
+}

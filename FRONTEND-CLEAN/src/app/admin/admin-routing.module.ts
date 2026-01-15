@@ -1,28 +1,17 @@
 import { NgModule } from '@angular/core';
 import { RouterModule, Routes } from '@angular/router';
 import { UsersComponent } from './users/users.component';
-import { ArtistsComponent } from './artists/artists.component';
-import { ContractsComponent } from './contracts/contracts.component';
-import { DashboardComponent } from '../users/dashboard/dashboard.component';
+import { AdminDashboardComponent } from './pages/admin-dashboard/admin-dashboard.component';
+import { CreateUserComponent } from './pages/create-user/create-user.component';
+import { CreateArtistComponent } from './pages/create-artist/create-artist.component';
 
 const routes: Routes = [
-  {
-    path: '',
-    component: DashboardComponent
-  },
-  {
-    path: 'users',
-    component: UsersComponent
-  },
-  {
-    path: 'artists',
-    component: ArtistsComponent
-  },
-  {
-    path: 'contracts',
-    component: ContractsComponent
-  }
+  { path: '', component: AdminDashboardComponent },
+  { path: 'create-user', component: CreateUserComponent },
+  { path: 'create-artist', component: CreateArtistComponent },
+  { path: 'users', component: UsersComponent }
 ];
+
 
 
 @NgModule({

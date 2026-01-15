@@ -20,9 +20,10 @@ export class ArtistProfileComponent implements OnInit {
   constructor(private artistService: ArtistService) {}
 
   ngOnInit(): void {
-    // En real se obtiene desde token
-    this.artistService.getById('MI_ID').subscribe(res => {
-      this.artist = res;
-    });
+
+this.artistService.getById('MI_ID').subscribe((res) => {
+  this.artist = res;
+});
+
   }
 }

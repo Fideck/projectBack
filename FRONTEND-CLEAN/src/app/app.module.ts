@@ -20,7 +20,7 @@ import { JwtInterceptor } from './core/interceptors/jwt.interceptor';
     HttpClientModule,
 
     SharedModule,
-    AuthModule    
+    AuthModule
   ],
   providers: [
     {

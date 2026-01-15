@@ -7,6 +7,7 @@ import { ArtistDashboardComponent } from './pages/artist-dashboard/artist-dashbo
 import { ArtistProfileComponent } from './pages/artist-profile/artist-profile.component';
 import { ArtistEditComponent } from './pages/artist-edit/artist-edit.component';
 import { FormsModule } from '@angular/forms';
+import { ArtistContractsComponent } from './pages/artist-contracts/artist-contracts.component';
 
 
 @NgModule({
@@ -15,6 +16,7 @@ import { FormsModule } from '@angular/forms';
     ArtistDashboardComponent,
     ArtistProfileComponent,
     ArtistEditComponent,
+    ArtistContractsComponent,
   ],
   imports: [
     CommonModule,

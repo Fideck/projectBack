@@ -1,6 +1,6 @@
 import { Component } from '@angular/core';
 import { ActivatedRoute, Router } from '@angular/router';
-import { ContractService } from '../../../contracts/services/contract.service';
+import { ContractService, CreateContractDto } from '../../../contracts/services/contract.service';
 
 @Component({
   selector: 'app-request-contract',
@@ -9,7 +9,6 @@ import { ContractService } from '../../../contracts/services/contract.service';
 export class RequestContractComponent {
 
   artistId = '';
-
   eventDate = '';
   startTime = '';
   endTime = '';
@@ -24,18 +23,26 @@ export class RequestContractComponent {
   }
 
   request() {
-    this.contractService.create({
+
+    const dto: CreateContractDto = {
       artistId: this.artistId,
       eventDate: this.eventDate,
       startTime: this.startTime,
       endTime: this.endTime,
       city: this.city
-    }).subscribe({
+    };
+
+    this.contractService.create(dto).subscribe({
       next: () => {
-        alert('Contrato solicitado correctamente');
-        this.router.navigate(['/client']);
+        alert('✅ Contrato solicitado correctamente');
+        this.router.navigate(['/client/artists']);
       },
-      error: err => console.error(err)
+error: (err) => {
+  console.log('ERROR COMPLETO:', err);
+  console.log('ERROR BODY:', err.error);
+  alert(JSON.stringify(err.error));
+}
+
     });
   }
 }

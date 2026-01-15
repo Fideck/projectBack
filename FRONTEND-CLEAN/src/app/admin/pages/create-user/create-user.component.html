@@ -1,0 +1,15 @@
+<h2>Crear Usuario</h2>
+
+<input placeholder="Nombre" [(ngModel)]="name">
+<input placeholder="Email" [(ngModel)]="email">
+<input placeholder="Password" [(ngModel)]="password">
+
+<select [(ngModel)]="role">
+  <option value="CLIENT">CLIENTE</option>
+  <option value="ARTIST">ARTISTA</option>
+  <option value="ADMIN">ADMIN</option>
+</select>
+
+<br><br>
+<button (click)="save()">Guardar</button>
+

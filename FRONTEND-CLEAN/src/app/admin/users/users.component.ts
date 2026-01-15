@@ -1,5 +1,5 @@
 import { Component, OnInit } from '@angular/core';
-import { UserService } from '../../core/services/users.service';
+import { UserService, UserDto } from '../../core/services/user.service';
 
 @Component({
   selector: 'app-users',
@@ -7,19 +7,25 @@ import { UserService } from '../../core/services/users.service';
 })
 export class UsersComponent implements OnInit {
 
-  users: any[] = [];
+  users: UserDto[] = [];
 
   constructor(private userService: UserService) {}
 
   ngOnInit(): void {
-    this.userService.getAll().subscribe(res => {
-      this.users = res as any[];
+    this.loadUsers();
+  }
+
+  loadUsers() {
+    this.userService.getAll().subscribe({
+      next: (res: UserDto[]) => this.users = res,
+      error: err => console.error(err)
     });
   }
 
   delete(id: string) {
-    this.userService.delete(id).subscribe(() => {
-      this.users = this.users.filter(u => u.id !== id);
+    this.userService.delete(id).subscribe({
+      next: () => this.loadUsers(),
+      error: err => console.error(err)
     });
   }
 }

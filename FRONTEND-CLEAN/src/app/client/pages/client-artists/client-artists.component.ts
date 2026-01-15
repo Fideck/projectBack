@@ -1,5 +1,5 @@
 import { Component, OnInit } from '@angular/core';
-import { ArtistService } from '../../../artists/services/artist.service';
+import { ArtistService, ArtistDto } from '../../../artists/services/artist.service';
 
 @Component({
   selector: 'app-client-artists',
@@ -7,13 +7,13 @@ import { ArtistService } from '../../../artists/services/artist.service';
 })
 export class ClientArtistsComponent implements OnInit {
 
-  artists: any[] = [];
+  artists: ArtistDto[] = [];
 
   constructor(private artistService: ArtistService) {}
 
   ngOnInit(): void {
     this.artistService.getAll().subscribe({
-      next: (res: any) => this.artists = res,
+      next: (res: ArtistDto[]) => this.artists = res,
       error: err => console.error(err)
     });
   }

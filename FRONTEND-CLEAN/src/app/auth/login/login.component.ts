@@ -8,8 +8,8 @@ import { AuthService } from '../services/auth.service';
 })
 export class LoginComponent {
 
-  email: string = '';
-  password: string = '';
+  email = '';
+  password = '';
 
   constructor(
     private authService: AuthService,
@@ -18,15 +18,12 @@ export class LoginComponent {
 
   login() {
     this.authService.login(this.email, this.password).subscribe({
-      next: (res: any) => {
-        localStorage.setItem('token', res.token);
-        localStorage.setItem('role', res.role);
-
-        if (res.role === 'ADMIN') this.router.navigate(['/admin']);
-        else if (res.role === 'ARTIST') this.router.navigate(['/artist']);
+      next: (res) => {
+        if (res.user.role === 'ADMIN') this.router.navigate(['/admin']);
+        else if (res.user.role === 'ARTIST') this.router.navigate(['/artist']);
         else this.router.navigate(['/client']);
       },
-      error: () => alert('Credenciales incorrectas')
+      error: () => alert('❌ Credenciales incorrectas')
     });
   }
 }
